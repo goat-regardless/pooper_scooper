@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#ecfdf5"/>
+  <g fill="#a7f3d0"><circle cx="140" cy="120" r="60"/><circle cx="800" cy="150" r="40"/><circle cx="740" cy="500" r="70"/></g>
+  <text x="70" y="120" font-size="36" fill="#065f46">Eco-friendly waste removal</text>
+</svg>
